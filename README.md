@@ -1,4 +1,4 @@
-# Home-Automation-System-Tinkercad
+# Home-Automation-System
 <p align="center"><img src="output.png" width="500"></p>
 
 ## Overview
